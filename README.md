@@ -3,7 +3,6 @@
 An interactive Excel dashboard exploring the relationship between economic growth, food security, and poverty across Sub-Saharan African countries (2000–2024), built to demonstrate data cleaning, data modeling, and dashboard design skills in Excel.
 
 ![Dashboard Preview](assets/dashboard_preview.png)
-*(Screenshot of the dashboard — replace with your own image)*
 
 ---
 
